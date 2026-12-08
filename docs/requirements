@@ -16,8 +16,10 @@ Develop a modern data warehouse using SQL Server to consolidate sales data, enab
 
 ### Objective
 Develop SQL-based analytics to deliver detailed insights into:
-- **Customer Behavior**
-- **Product Performance**
-- **Sales Trends**
+- **Artist Analysis**
+- **Artwork Analysis**
+- **Museum Analysis**
+- **Artwork Pricing & Dimensions**
 
-These insights empower stakeholders with key business metrics, enabling strategic decision-making.
+These insights provide a comprehensive understanding of the art collection, highlighting artistic trends, artist contributions, museum collections
+and artwork characteristics to support data-driven exploration and decision-making.
