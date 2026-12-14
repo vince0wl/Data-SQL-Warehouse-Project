@@ -32,12 +32,15 @@ flowchart TD
 
     D1 --> E["SQL Queries and Analysis"]
 ```
+![Medallion Architecture](docs/data_architecture.png)
 
 ### Bronze Layer
 
 The Bronze layer stores the raw data loaded from the source datasets.
 
 Its purpose is to preserve the original information before applying transformations.
+
+![Data Overview](docs/tables.png)
 
 ### Silver Layer
 
@@ -64,6 +67,8 @@ It is designed to provide a structured representation of artworks and their rela
 
 ## Gold Data Model
 
+![Data Flow](docs/data_flow.png)
+
 The Gold layer contains the following views:
 
 | View | Description |
@@ -79,6 +84,8 @@ The Gold layer contains the following views:
 The model combines descriptive views with a fact-like view and a bridge view to represent different data relationships.
 
 **Note:** The price attributes `sale_price` and `regular_price` are retained from the source dataset. Their original business meaning is not independently verified.
+
+![Medallion Model](docs/data_model.png)
 
 ## Data Quality
 
@@ -118,34 +125,11 @@ Data-SQL-Warehouse-Project/
 └── README.md
 ```
 
-## Getting Started
-
-To explore or reproduce the project:
-
-1. Clone this repository.
-2. Open SQL Server Management Studio.
-3. Connect to your SQL Server instance.
-4. Create the required database.
-5. Execute the SQL scripts in the appropriate order, starting with the Bronze layer.
-6. Load and validate the Silver layer.
-7. Create the Gold views.
-8. Run analytical queries against the Gold layer.
-
-Refer to the `scripts/` and `docs/` folders for the SQL implementation and additional documentation.
-
 ## Project Background
 
 This project is inspired by the data warehousing course and practical exercises from **Data with Baraa**.
 
 It extends the learning experience by applying the same architectural principles to a different dataset and by introducing additional data quality considerations.
-
-## Future Improvements
-
-- Create an Entity Relationship Diagram (ERD) for the Gold layer.
-- Add more analytical SQL queries.
-- Improve automated data quality checks.
-- Document the ETL process in greater detail.
-- Develop a dashboard for exploring artworks, artists and museums.
 
 ## License
 
