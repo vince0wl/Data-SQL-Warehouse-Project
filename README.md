@@ -32,7 +32,6 @@ flowchart TD
 
     D1 --> E["SQL Queries and Analysis"]
 ```
-![Medallion Architecture](docs/data_architecture.png)
 
 ### Bronze Layer
 
@@ -65,9 +64,9 @@ The Gold layer exposes analytical views based on the cleaned Silver data.
 
 It is designed to provide a structured representation of artworks and their relationships with artists, museums, subjects and canvas sizes.
 
-## Gold Data Model
+![Medallion Architecture](docs/data_architecture.png)
 
-![Data Flow](docs/data_flow.png)
+## Gold Data Model
 
 The Gold layer contains the following views:
 
@@ -84,6 +83,8 @@ The Gold layer contains the following views:
 The model combines descriptive views with a fact-like view and a bridge view to represent different data relationships.
 
 **Note:** The price attributes `sale_price` and `regular_price` are retained from the source dataset. Their original business meaning is not independently verified.
+
+![Data Flow](docs/data_flow.png)
 
 ![Medallion Model](docs/data_model.png)
 
