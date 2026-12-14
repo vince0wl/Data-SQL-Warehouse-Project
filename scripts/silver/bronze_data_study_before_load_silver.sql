@@ -101,6 +101,69 @@ GROUP BY
     thumbnail_large_url
 HAVING COUNT(*) > 1; -- all perfect duplicates
 
+/* Duplicates:
+work_id
+122662
+122691
+181318
+181331
+181340
+181349
+181356
+181363
+181390
+181396
+181403
+181412
+181420
+181427
+181434
+181441
+181448
+181457
+181475
+181483
+181491
+181499
+181508
+181517
+181526
+181533
+181540
+181547
+181555
+181562
+181569
+181576
+181585
+181594
+181743
+181752
+181761
+181777
+181784
+181791
+181798
+181805
+181813
+181820
+181827
+181834
+181841
+181848
+181855
+181864
+181873
+181882
+181891
+181900
+181909
+181918
+181925
+181932
+181941
+*/
+
 
 -- TABLE BRONZE.MUSEUM
 SELECT * FROM bronze.museum
@@ -270,6 +333,53 @@ HAVING COUNT(*) > 1
    AND COUNT(DISTINCT CONCAT(sale_price, '|', regular_price)) > 1;
 -- every (work_id, size_id) combination has the same price, so
 -- they are all perfect duplicates
+
+
+-- Check size_id values that cannot be converted to INT
+SELECT
+    work_id,
+    size_id,
+    sale_price,
+    regular_price
+FROM bronze.product_size
+WHERE TRY_CONVERT(INT, TRIM(size_id)) IS NULL
+ORDER BY work_id; -- lot of anomalies?? Decimal numbers, #VALUE!
+
+-- Classify size_id values
+SELECT
+    CASE
+        WHEN TRY_CONVERT(DECIMAL(18,3), TRIM(size_id)) IS NULL
+            THEN 'Non numeric'
+        WHEN TRY_CONVERT(INT, TRIM(size_id)) IS NULL
+            THEN 'Decimal'
+        ELSE 'Integer'
+    END AS value_type,
+    COUNT(*) AS total_rows
+FROM bronze.product_size
+GROUP BY
+    CASE
+        WHEN TRY_CONVERT(DECIMAL(18,3), TRIM(size_id)) IS NULL
+            THEN 'Non numeric'
+        WHEN TRY_CONVERT(INT, TRIM(size_id)) IS NULL
+            THEN 'Decimal'
+        ELSE 'Integer'
+    END;
+
+    /* Found:
+        - 109.332 INT;
+        - 116 decimals;
+        - 212 valori not numeric values.
+    */
+
+-- Check integer size_id values without a matching canvas_size record
+SELECT DISTINCT
+    ps.size_id
+FROM bronze.product_size AS ps
+LEFT JOIN bronze.canvas_size AS cs
+    ON TRY_CONVERT(INT, TRIM(ps.size_id)) = cs.size_id
+WHERE TRY_CONVERT(INT, TRIM(ps.size_id)) IS NOT NULL
+  AND cs.size_id IS NULL
+ORDER BY ps.size_id; -- none
 
 
 -- TABLE BRONZE.SUBJECT
