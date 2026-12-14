@@ -276,6 +276,71 @@ BEGIN
 	PRINT '>> -------------';
 
 
+    -- Loading silver.product_size
+    -- Remove exact duplicates
+    SET @start_time = GETDATE();
+    PRINT '>> Truncating Table: silver.product_size';
+    TRUNCATE TABLE silver.product_size;
+    PRINT '>> Inserting Data Into: silver.product_size';
+
+	INSERT INTO silver.product_size (
+	    work_id,
+	    size_id,
+	    size_id_int,
+	    size_id_status,
+	    sale_price,
+	    regular_price
+	)
+	SELECT DISTINCT
+		b.work_id,
+		TRIM(b.size_id) AS size_id,
+
+    -- Convert size_id only if it is a valid integer
+    CASE
+        WHEN TRY_CONVERT(INT, TRIM(b.size_id)) IS NOT NULL
+         AND EXISTS (
+             SELECT 1
+             FROM silver.canvas_size AS cs
+             WHERE cs.size_id = TRY_CONVERT(INT, TRIM(b.size_id))
+         )
+        THEN TRY_CONVERT(INT, TRIM(b.size_id))
+        ELSE NULL
+    END AS size_id_int,
+
+    -- Classify size_id data quality
+    CASE
+        WHEN TRY_CONVERT(DECIMAL(18,3), TRIM(b.size_id)) IS NULL
+            THEN 'NON_NUMERIC'
+
+        WHEN TRY_CONVERT(INT, TRIM(b.size_id)) IS NULL
+            THEN 'DECIMAL_UNVERIFIED'
+
+        WHEN NOT EXISTS (
+            SELECT 1
+            FROM silver.canvas_size AS cs
+            WHERE cs.size_id = TRY_CONVERT(INT, TRIM(b.size_id))
+        )
+            THEN 'UNMATCHED'
+
+        ELSE 'VALID'
+    END AS size_id_status,
+
+    TRY_CONVERT(DECIMAL(10,2), NULLIF(TRIM(b.sale_price), '')),
+    TRY_CONVERT(DECIMAL(10,2), NULLIF(TRIM(b.regular_price), ''))
+
+	FROM bronze.product_size AS b
+	WHERE b.work_id IS NOT NULL
+	  AND NULLIF(TRIM(b.size_id), '') IS NOT NULL;
+
+    SET @end_time = GETDATE();
+
+    PRINT '>> Load Duration: '
+        + CAST(DATEDIFF(SECOND, @start_time, @end_time) AS NVARCHAR(10))
+        + ' seconds';
+
+    PRINT '>> -------------';
+
+
 	-- Loading silver.subject
 	-- Remove duplicates
 	SET @start_time = GETDATE();
@@ -356,3 +421,4 @@ BEGIN CATCH
 	PRINT '=========================================='
 END CATCH
 END
+
