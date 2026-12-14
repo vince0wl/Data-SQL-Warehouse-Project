@@ -1,0 +1,221 @@
+<mxfile host="app.diagrams.net" agent="5.0 (Macintosh; Intel Mac OS X 10_14_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.116 Safari/537.36" pages="2">
+  <diagram id="R2lEEEUBdFMjLlhIrx00" name="Pagina-1">
+    <mxGraphModel dx="2929" dy="1473" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" background="light-dark(#FFFFFF,#121212)" math="0" shadow="0" extFonts="Permanent Marker^https://fonts.googleapis.com/css?family=Permanent+Marker">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ThXltSkRlDrp74wymwY6-45" parent="1" style="shape=table;startSize=90;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=0;align=center;resizeLast=1;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontSize=30;" value="bridge_artwork_subjects" vertex="1">
+          <mxGeometry height="360" width="510" x="1680" y="1160" as="geometry" />
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-46" parent="ThXltSkRlDrp74wymwY6-45" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=#f8cecc;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontStyle=0;strokeColor=#b85450;fontSize=30;" value="" vertex="1">
+          <mxGeometry height="100" width="510" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-47" parent="ThXltSkRlDrp74wymwY6-46" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontSize=30;" value="PK" vertex="1">
+          <mxGeometry height="100" width="110" as="geometry">
+            <mxRectangle height="100" width="110" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-48" parent="ThXltSkRlDrp74wymwY6-46" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontSize=30;" value="work_id" vertex="1">
+          <mxGeometry height="100" width="400" x="110" as="geometry">
+            <mxRectangle height="100" width="400" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-49" parent="ThXltSkRlDrp74wymwY6-45" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontStyle=0;fontSize=30;" value="" vertex="1">
+          <mxGeometry height="170" width="510" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-50" parent="ThXltSkRlDrp74wymwY6-49" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontStyle=0;fontSize=30;" value="" vertex="1">
+          <mxGeometry height="170" width="110" as="geometry">
+            <mxRectangle height="170" width="110" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-51" parent="ThXltSkRlDrp74wymwY6-49" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontStyle=0;fontSize=30;" value="url&#xa;thumbnail_small_url&#xa;thumbnail_large_url" vertex="1">
+          <mxGeometry height="170" width="400" x="110" as="geometry">
+            <mxRectangle height="170" width="400" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-121" parent="1" style="shape=table;startSize=90;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=0;align=center;resizeLast=1;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontSize=30;" value="fact_artwork_sizes" vertex="1">
+          <mxGeometry height="360" width="510" x="1680" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-122" parent="ThXltSkRlDrp74wymwY6-121" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=#f8cecc;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontStyle=0;strokeColor=#b85450;fontSize=30;" value="" vertex="1">
+          <mxGeometry height="100" width="510" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-123" parent="ThXltSkRlDrp74wymwY6-122" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontSize=30;" value="PK" vertex="1">
+          <mxGeometry height="100" width="110" as="geometry">
+            <mxRectangle height="100" width="110" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-124" parent="ThXltSkRlDrp74wymwY6-122" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontSize=30;" value="work_id" vertex="1">
+          <mxGeometry height="100" width="400" x="110" as="geometry">
+            <mxRectangle height="100" width="400" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-125" parent="ThXltSkRlDrp74wymwY6-121" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontStyle=0;fontSize=30;" value="" vertex="1">
+          <mxGeometry height="170" width="510" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-126" parent="ThXltSkRlDrp74wymwY6-125" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontStyle=0;fontSize=30;" value="" vertex="1">
+          <mxGeometry height="170" width="110" as="geometry">
+            <mxRectangle height="170" width="110" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-127" parent="ThXltSkRlDrp74wymwY6-125" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontStyle=0;fontSize=30;" value="url&#xa;thumbnail_small_url&#xa;thumbnail_large_url" vertex="1">
+          <mxGeometry height="170" width="400" x="110" as="geometry">
+            <mxRectangle height="170" width="400" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-128" parent="1" style="shape=table;startSize=90;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=0;align=center;resizeLast=1;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontSize=30;" value="dim_canvas_size" vertex="1">
+          <mxGeometry height="360" width="510" x="1000" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-129" parent="ThXltSkRlDrp74wymwY6-128" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=#f8cecc;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontStyle=0;strokeColor=#b85450;fontSize=30;" value="" vertex="1">
+          <mxGeometry height="100" width="510" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-130" parent="ThXltSkRlDrp74wymwY6-129" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontSize=30;" value="PK" vertex="1">
+          <mxGeometry height="100" width="110" as="geometry">
+            <mxRectangle height="100" width="110" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-131" parent="ThXltSkRlDrp74wymwY6-129" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontSize=30;" value="work_id" vertex="1">
+          <mxGeometry height="100" width="400" x="110" as="geometry">
+            <mxRectangle height="100" width="400" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-132" parent="ThXltSkRlDrp74wymwY6-128" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontStyle=0;fontSize=30;" value="" vertex="1">
+          <mxGeometry height="170" width="510" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-133" parent="ThXltSkRlDrp74wymwY6-132" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontStyle=0;fontSize=30;" value="" vertex="1">
+          <mxGeometry height="170" width="110" as="geometry">
+            <mxRectangle height="170" width="110" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-134" parent="ThXltSkRlDrp74wymwY6-132" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontStyle=0;fontSize=30;" value="url&#xa;thumbnail_small_url&#xa;thumbnail_large_url" vertex="1">
+          <mxGeometry height="170" width="400" x="110" as="geometry">
+            <mxRectangle height="170" width="400" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-135" parent="1" style="shape=table;startSize=90;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=0;align=center;resizeLast=1;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontSize=30;" value="dim_museums" vertex="1">
+          <mxGeometry height="360" width="510" x="260" y="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-136" parent="ThXltSkRlDrp74wymwY6-135" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=#f8cecc;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontStyle=0;strokeColor=#b85450;fontSize=30;" value="" vertex="1">
+          <mxGeometry height="100" width="510" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-137" parent="ThXltSkRlDrp74wymwY6-136" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontSize=30;" value="PK" vertex="1">
+          <mxGeometry height="100" width="110" as="geometry">
+            <mxRectangle height="100" width="110" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-138" parent="ThXltSkRlDrp74wymwY6-136" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontSize=30;" value="work_id" vertex="1">
+          <mxGeometry height="100" width="400" x="110" as="geometry">
+            <mxRectangle height="100" width="400" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-139" parent="ThXltSkRlDrp74wymwY6-135" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontStyle=0;fontSize=30;" value="" vertex="1">
+          <mxGeometry height="170" width="510" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-140" parent="ThXltSkRlDrp74wymwY6-139" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontStyle=0;fontSize=30;" value="" vertex="1">
+          <mxGeometry height="170" width="110" as="geometry">
+            <mxRectangle height="170" width="110" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-141" parent="ThXltSkRlDrp74wymwY6-139" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontStyle=0;fontSize=30;" value="url&#xa;thumbnail_small_url&#xa;thumbnail_large_url" vertex="1">
+          <mxGeometry height="170" width="400" x="110" as="geometry">
+            <mxRectangle height="170" width="400" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-142" parent="1" style="shape=table;startSize=90;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=0;align=center;resizeLast=1;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontSize=30;" value="dim_artists" vertex="1">
+          <mxGeometry height="360" width="510" x="230" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-143" parent="ThXltSkRlDrp74wymwY6-142" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=#f8cecc;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontStyle=0;strokeColor=#b85450;fontSize=30;" value="" vertex="1">
+          <mxGeometry height="100" width="510" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-144" parent="ThXltSkRlDrp74wymwY6-143" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontSize=30;" value="PK" vertex="1">
+          <mxGeometry height="100" width="110" as="geometry">
+            <mxRectangle height="100" width="110" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-145" parent="ThXltSkRlDrp74wymwY6-143" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontSize=30;" value="work_id" vertex="1">
+          <mxGeometry height="100" width="400" x="110" as="geometry">
+            <mxRectangle height="100" width="400" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-146" parent="ThXltSkRlDrp74wymwY6-142" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontStyle=0;fontSize=30;" value="" vertex="1">
+          <mxGeometry height="170" width="510" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-147" parent="ThXltSkRlDrp74wymwY6-146" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontStyle=0;fontSize=30;" value="" vertex="1">
+          <mxGeometry height="170" width="110" as="geometry">
+            <mxRectangle height="170" width="110" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-148" parent="ThXltSkRlDrp74wymwY6-146" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontStyle=0;fontSize=30;" value="url&#xa;thumbnail_small_url&#xa;thumbnail_large_url" vertex="1">
+          <mxGeometry height="170" width="400" x="110" as="geometry">
+            <mxRectangle height="170" width="400" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-149" parent="1" style="shape=table;startSize=90;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=0;align=center;resizeLast=1;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontSize=30;" value="museum_hours" vertex="1">
+          <mxGeometry height="360" width="510" x="970" y="1110" as="geometry" />
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-150" parent="ThXltSkRlDrp74wymwY6-149" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=#f8cecc;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontStyle=0;strokeColor=#b85450;fontSize=30;" value="" vertex="1">
+          <mxGeometry height="100" width="510" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-151" parent="ThXltSkRlDrp74wymwY6-150" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontSize=30;" value="PK" vertex="1">
+          <mxGeometry height="100" width="110" as="geometry">
+            <mxRectangle height="100" width="110" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-152" parent="ThXltSkRlDrp74wymwY6-150" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontSize=30;" value="work_id" vertex="1">
+          <mxGeometry height="100" width="400" x="110" as="geometry">
+            <mxRectangle height="100" width="400" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-153" parent="ThXltSkRlDrp74wymwY6-149" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontStyle=0;fontSize=30;" value="" vertex="1">
+          <mxGeometry height="170" width="510" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-154" parent="ThXltSkRlDrp74wymwY6-153" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontStyle=0;fontSize=30;" value="" vertex="1">
+          <mxGeometry height="170" width="110" as="geometry">
+            <mxRectangle height="170" width="110" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-155" parent="ThXltSkRlDrp74wymwY6-153" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontStyle=0;fontSize=30;" value="url&#xa;thumbnail_small_url&#xa;thumbnail_large_url" vertex="1">
+          <mxGeometry height="170" width="400" x="110" as="geometry">
+            <mxRectangle height="170" width="400" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-156" parent="1" style="shape=table;startSize=90;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=0;align=center;resizeLast=1;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontSize=30;" value="dim_artworks" vertex="1">
+          <mxGeometry height="360" width="510" x="970" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-157" parent="ThXltSkRlDrp74wymwY6-156" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=#f8cecc;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontStyle=0;strokeColor=#b85450;fontSize=30;" value="" vertex="1">
+          <mxGeometry height="100" width="510" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-158" parent="ThXltSkRlDrp74wymwY6-157" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontSize=30;" value="PK" vertex="1">
+          <mxGeometry height="100" width="110" as="geometry">
+            <mxRectangle height="100" width="110" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-159" parent="ThXltSkRlDrp74wymwY6-157" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontSize=30;" value="work_id" vertex="1">
+          <mxGeometry height="100" width="400" x="110" as="geometry">
+            <mxRectangle height="100" width="400" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-160" parent="ThXltSkRlDrp74wymwY6-156" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontStyle=0;fontSize=30;" value="" vertex="1">
+          <mxGeometry height="170" width="510" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-161" parent="ThXltSkRlDrp74wymwY6-160" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontStyle=0;fontSize=30;" value="" vertex="1">
+          <mxGeometry height="170" width="110" as="geometry">
+            <mxRectangle height="170" width="110" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThXltSkRlDrp74wymwY6-162" parent="ThXltSkRlDrp74wymwY6-160" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;sketch=1;curveFitting=1;jiggle=2;fontFamily=Lucida Console;fontStyle=0;fontSize=30;" value="url&#xa;thumbnail_small_url&#xa;thumbnail_large_url" vertex="1">
+          <mxGeometry height="170" width="400" x="110" as="geometry">
+            <mxRectangle height="170" width="400" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="Cjvj07HHW3aMdQYwHqsy" name="Pagina-2">
+    <mxGraphModel dx="1201" dy="604" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
