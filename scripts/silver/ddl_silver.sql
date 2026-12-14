@@ -93,7 +93,9 @@ GO
 
 CREATE TABLE silver.product_size (
     work_id                 INT,
-    size_id                 INT,
+    size_id                 NVARCHAR(50),  -- Original value from Bronze
+    size_id_int             INT,           -- Valid integer ID, NULL if invalid
+    size_id_status          VARCHAR(30),  -- Data quality status
     sale_price              DECIMAL(10,2),
     regular_price           DECIMAL(10,2),
     dwh_create_date         DATETIME2 DEFAULT GETDATE()
